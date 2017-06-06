@@ -1,2 +1,2 @@
-The project's code style is based on the [http://www.oracle.com/technetwork/java/codeconvtoc-136057.html](Code Conventions for the Java Programming Language). Exceptions to this code style are as follows:
+The project's code style is based on the [Code Conventions for the Java Programming Language](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html). Exceptions to this code style are as follows:
 * Use two spaces for indentation instead of four spaces. Continuation of lines is four spaces (two space indent, two times).
